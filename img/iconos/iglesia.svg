@@ -1,0 +1,32 @@
+<svg width="160" height="160" viewBox="0 0 160 160" fill="none" xmlns="http://www.w3.org/2000/svg">
+
+<g stroke="#c9a15b" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+
+    <!-- techo irregular -->
+    <path d="M38 72 C50 58 67 44 80 32 C94 45 111 58 123 72"/>
+
+    <path d="M44 72 C58 68 103 68 117 72"/>
+
+
+    <!-- paredes -->
+    <path d="M52 72 C52 88 52 108 54 124"/>
+    <path d="M108 72 C108 88 108 108 106 124"/>
+
+    <path d="M54 124 C70 122 91 122 106 124"/>
+
+
+    <!-- puerta arqueada -->
+    <path d="M68 123 V94 C68 84 74 78 80 78 C87 78 93 84 93 94 V123"/>
+
+
+    <!-- campanario -->
+    <path d="M70 61 C70 53 75 48 80 48 C86 48 90 53 90 61"/>
+
+
+    <!-- cruz -->
+    <path d="M80 28 V16"/>
+    <path d="M75 22 H85"/>
+
+</g>
+
+</svg>

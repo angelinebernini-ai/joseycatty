@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 200" preserveAspectRatio="none">
+  <!-- Cuerda dorada del itinerario.
+       preserveAspectRatio="none" deja que se estire a lo ancho del contenedor;
+       non-scaling-stroke evita que el trazo adelgace al estirarse. -->
+  <path d="M 0 100
+           C 60 100, 90 55, 160 55
+           S 250 145, 330 115
+           S 420 55, 500 70
+           S 590 145, 670 125
+           S 760 55, 840 70
+           S 940 118, 1000 100"
+        fill="none"
+        stroke="#BDA042"
+        stroke-width="3"
+        stroke-linecap="round"
+        vector-effect="non-scaling-stroke"/>
+</svg>

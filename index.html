@@ -1,0 +1,483 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="José y Katty se casan el 24 de octubre de 2026 en Chicureo. Confirma tu asistencia.">
+    <meta name="theme-color" content="#2A4B44">
+
+    <title>José &amp; Katty | Nos Casamos</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet"
+          href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cormorant+Garamond:wght@300;400;500;600&family=Lora:wght@400;500;600&family=Parisienne&display=swap">
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <script defer src="js/main.js"></script>
+
+</head>
+
+
+<body>
+
+
+<!-- ============================================================
+     HERO — sobre + rombo con los nombres
+     ============================================================ -->
+
+<header id="hero" class="hero">
+
+    <button type="button" class="sobre" id="sobre">
+
+        <span class="sobre__solapa" aria-hidden="true"></span>
+
+        <span class="sobre__sello" aria-hidden="true">
+            <svg viewBox="0 0 100 100" preserveAspectRatio="none">
+                <polygon points="50,2 98,50 50,98 2,50"/>
+            </svg>
+            <span class="sobre__iniciales">J<em>y</em>K</span>
+        </span>
+
+        <span class="sobre__txt">Abrir invitación</span>
+
+    </button>
+
+
+    <div class="hero__contenido" id="heroContenido" tabindex="-1">
+
+        <p class="eyebrow">Tenemos el agrado de invitarte</p>
+
+        <div class="rombo">
+
+            <svg class="rombo__marco" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">
+                <polygon points="50,1 99,50 50,99 1,50"/>
+            </svg>
+
+            <h1 class="rombo__txt">
+                <span>JOSÉ</span>
+                <em>y</em>
+                <span>KATTY</span>
+            </h1>
+
+        </div>
+
+        <p class="hero__fecha">24 · Octubre · 2026</p>
+
+        <!-- Reproductor de la canción, igual que en la referencia:
+             play/pausa, barra de avance y tiempo. -->
+        <div class="reproductor">
+
+            <button type="button" class="reproductor__btn" id="btnMusica"
+                    aria-pressed="false" aria-label="Reproducir la música">
+
+                <svg class="reproductor__ico reproductor__ico--play"
+                     viewBox="0 0 24 24" aria-hidden="true">
+                    <polygon points="9.5,7 17,12 9.5,17"/>
+                </svg>
+
+                <svg class="reproductor__ico reproductor__ico--pausa"
+                     viewBox="0 0 24 24" aria-hidden="true">
+                    <rect x="9" y="7" width="2.4" height="10" rx="1"/>
+                    <rect x="13.6" y="7" width="2.4" height="10" rx="1"/>
+                </svg>
+
+            </button>
+
+            <input type="range" class="reproductor__barra" id="barraMusica"
+                   value="0" min="0" max="100" step="0.1"
+                   aria-label="Avance de la canción">
+
+            <span class="reproductor__tiempo">
+                <span id="tiempoActual">0:00</span>
+            </span>
+
+        </div>
+
+    </div>
+
+</header>
+
+
+
+<main>
+
+
+<!-- ============================================================
+     EL EVENTO — fecha, ceremonia y recepción
+     ============================================================ -->
+
+<section id="evento" class="seccion">
+
+    <div class="contenido">
+
+        <p class="invitacion">
+            Tenemos el agrado de invitarlos a celebrar
+            el día más importante de nuestras vidas...
+            <strong>nuestro matrimonio</strong>
+        </p>
+
+        <div class="fecha">
+
+            <span class="fecha__dia">24</span>
+
+            <span class="fecha__txt">
+                <span class="fecha__mes">de octubre</span>
+                <span class="fecha__hora">A las 17:30 hrs</span>
+            </span>
+
+        </div>
+
+        <div class="lugares">
+
+            <div class="lugar">
+
+                <p class="eyebrow">Ceremonia</p>
+
+                <h2 class="lugar__nombre">Parroquia Verbo Divino Chicureo</h2>
+
+                <p class="lugar__dir">
+                    Av. Chicureo 12500<br>
+                    Chicureo, Colina
+                </p>
+
+                <p class="lugar__hora">17:30 hrs</p>
+
+                <a class="btn" href="https://maps.app.goo.gl/t9A9g87VhudEYDfq8"
+                   target="_blank" rel="noopener">
+                    Cómo llegar
+                </a>
+
+            </div>
+
+
+            <div class="lugar">
+
+                <p class="eyebrow">Recepción</p>
+
+                <h2 class="lugar__nombre">Casona Chicureo</h2>
+
+                <p class="lugar__dir">
+                    El alba 2 parcela 24 lote 1<br>
+                    Chicureo, Colina
+                </p>
+
+                <p class="lugar__hora">19:00 hrs</p>
+
+                <a class="btn" href="https://maps.app.goo.gl/omHmE7WJAwg37iip6"
+                   target="_blank" rel="noopener">
+                    Cómo llegar
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- ============================================================
+     NUESTRA HISTORIA
+     ============================================================ -->
+
+<section id="historia" class="seccion">
+
+    <div class="contenido">
+
+        <div class="collage">
+
+            <figure class="polaroid">
+                <img src="img/historia/historia1.jpg" alt="José y Katty" loading="lazy">
+            </figure>
+
+            <figure class="polaroid">
+                <img src="img/historia/historia2.jpg" alt="José y Katty" loading="lazy">
+            </figure>
+
+        </div>
+
+        <h2 class="titulo">Nuestra historia</h2>
+
+        <div class="prosa">
+
+            <p>
+                Sin buscarnos, nos encontramos en una mágica noche
+                de Año Nuevo de 2023. Bastó un baile para que nuestras
+                miradas se cruzaran y comenzara una aventura que,
+                desde ese día, no ha dejado de crecer.
+            </p>
+
+            <p>
+                Con el tiempo descubrimos que compartíamos mucho más
+                que una conexión. Viajes, panoramas, conversaciones
+                interminables y miles de recuerdos nos hicieron darnos
+                cuenta de que, además de enamorarnos, nos convertimos
+                en un gran equipo.
+            </p>
+
+            <p>
+                Ese mismo camino nos llevó a dar un paso más y formar
+                nuestro hogar. Un lugar donde cada día seguimos
+                construyendo una vida juntos, compartiendo nuevos
+                desafíos, celebrando los pequeños momentos y soñando
+                con todo lo que viene.
+            </p>
+
+            <p>
+                Y una noche de cine, de esas que quedan para siempre
+                en la memoria, llegó la pregunta que marcaría el
+                comienzo de un nuevo capítulo.
+            </p>
+
+            <p class="prosa__cierre">
+                Todo comenzó con un baile… y queremos que esa misma
+                pista de baile sea testigo de la celebración más
+                importante de nuestras vidas.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- ============================================================
+     ITINERARIO
+     ============================================================ -->
+
+<section id="itinerario" class="seccion">
+
+    <div class="contenido contenido--ancho">
+
+        <h2 class="titulo">Itinerario</h2>
+
+        <ol class="itinerario">
+
+            <li class="hito hito--arriba">
+                <span class="hito__icono">
+                    <img src="img/itinerario/iglesia.png" alt="" loading="lazy">
+                </span>
+                <h3 class="hito__nombre">Ceremonia</h3>
+                <span class="hito__hora">17:30 hrs</span>
+            </li>
+
+            <li class="hito hito--abajo">
+                <span class="hito__icono">
+                    <img src="img/itinerario/copas.jpg" alt="" loading="lazy">
+                </span>
+                <h3 class="hito__nombre">Recepción</h3>
+                <span class="hito__hora">19:00 hrs</span>
+            </li>
+
+            <li class="hito hito--arriba">
+                <span class="hito__icono">
+                    <img src="img/itinerario/cena.jpg" alt="" loading="lazy">
+                </span>
+                <h3 class="hito__nombre">Cena</h3>
+                <span class="hito__hora">20:30 hrs</span>
+            </li>
+
+            <li class="hito hito--abajo">
+                <span class="hito__icono">
+                    <img src="img/itinerario/baile.jpg" alt="" loading="lazy">
+                </span>
+                <h3 class="hito__nombre">Fiesta</h3>
+                <span class="hito__hora">22:00 hrs</span>
+            </li>
+
+        </ol>
+
+    </div>
+
+</section>
+
+
+
+<!-- ============================================================
+     DETALLES — dress code y regalos
+     ============================================================ -->
+
+<section id="detalles" class="seccion">
+
+    <div class="contenido">
+
+        <h2 class="titulo">Dress code</h2>
+
+        <p class="bajada">Tu mejor tenida formal.</p>
+
+        <div class="colores">
+
+            <div class="color">
+                <span class="color__disco color__disco--blanco" aria-hidden="true"></span>
+                <h3 class="color__nombre">Blanco</h3>
+                <p>Reservado exclusivamente para la novia.</p>
+            </div>
+
+            <div class="color">
+                <span class="color__disco color__disco--azul" aria-hidden="true"></span>
+                <h3 class="color__nombre">Azul marino</h3>
+                <p>Será utilizado por las damas de honor.</p>
+            </div>
+
+        </div>
+
+        <h2 class="titulo">Regalos</h2>
+
+        <p class="bajada">
+            El mejor regalo será poder compartir este día con ustedes.
+        </p>
+
+        <p class="prosa prosa--suelta">
+            Si además deseas hacernos un regalo, hemos preparado una lista de
+            sueños con mucho cariño. Cualquier aporte será un hermoso comienzo
+            para esta nueva etapa de nuestras vidas.
+        </p>
+
+        <a class="btn" href="https://milistadenovios.cl/lista/joseykatty"
+           target="_blank" rel="noopener">
+            Ver nuestra lista de regalos
+        </a>
+
+    </div>
+
+</section>
+
+
+
+<!-- ============================================================
+     CELEBRA — banda verde: cuenta regresiva + confirmación
+     ============================================================ -->
+
+<section id="celebra" class="banda">
+
+    <div class="contenido">
+
+        <img class="divisor" src="img/deco/divisor-1.gif" alt="" width="1366" height="231" loading="lazy">
+
+        <h2 class="titulo titulo--claro">Cuenta regresiva</h2>
+
+        <p class="bajada bajada--clara">Queda menos para disfrutar el gran día</p>
+
+        <div class="cuenta" id="countdown">
+            <p class="cuenta__espera">Próximamente</p>
+        </div>
+
+
+        <div class="rsvp">
+
+            <img class="divisor" src="img/deco/divisor-2.gif" alt="" width="1366" height="231" loading="lazy">
+
+            <h2 class="titulo titulo--claro">Confirma tu asistencia</h2>
+
+            <p class="bajada bajada--clara">
+                Nos haría muy felices contar con tu presencia.
+                Por favor confirma antes del 1 de octubre de 2026.
+            </p>
+
+            <form id="rsvpForm" novalidate>
+
+                <div class="campo">
+                    <label for="nombre">Nombre y apellido</label>
+                    <input type="text" id="nombre" name="nombre" autocomplete="name" required>
+                </div>
+
+                <fieldset class="opciones">
+                    <legend>¿Nos acompañarás?</legend>
+                    <label class="opcion">
+                        <input type="radio" name="asiste" value="Sí" required>
+                        <span>Sí</span>
+                    </label>
+                    <label class="opcion">
+                        <input type="radio" name="asiste" value="No">
+                        <span>No</span>
+                    </label>
+                </fieldset>
+
+                <fieldset class="opciones" id="grupoAcompanante" hidden>
+                    <legend>¿Asistirás con acompañante?</legend>
+                    <label class="opcion">
+                        <input type="radio" name="acompanante" value="Sí">
+                        <span>Sí</span>
+                    </label>
+                    <label class="opcion">
+                        <input type="radio" name="acompanante" value="No">
+                        <span>No</span>
+                    </label>
+                </fieldset>
+
+                <div class="campo" id="campoAcompanante" hidden>
+                    <label for="nombreAcompanante">Nombre del acompañante</label>
+                    <input type="text" id="nombreAcompanante" name="nombreAcompanante">
+                </div>
+
+                <div class="campo" id="campoRestriccion" hidden>
+                    <label for="restriccion">Restricción alimentaria (opcional)</label>
+                    <textarea id="restriccion" name="restriccion" rows="3"></textarea>
+                </div>
+
+                <button type="submit" class="btn btn--claro" id="btnEnviar">
+                    Confirmar asistencia
+                </button>
+
+                <p id="mensaje" class="mensaje" role="status" aria-live="polite"></p>
+
+            </form>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+</main>
+
+
+
+<!-- ============================================================
+     CIERRE
+     ============================================================ -->
+
+<footer id="cierre" class="cierre">
+
+    <div class="contenido">
+
+        <figure class="polaroid polaroid--grande">
+            <img src="img/hero/portada.jpg" alt="José y Katty" loading="lazy">
+        </figure>
+
+        <p class="cierre__aviso">Esta invitación es sólo para adultos</p>
+
+        <p class="cierre__despedida">
+            ¡Vamos a celebrar juntos!<br>Te esperamos
+        </p>
+
+        <p class="cierre__monograma">J<em>&amp;</em>K</p>
+
+    </div>
+
+</footer>
+
+
+<!-- Música de fondo — arranca al abrir el sobre.
+     El AAC pesa la mitad que el MP3 y lo entienden todos los
+     navegadores actuales; el MP3 queda de respaldo. Sólo se
+     descarga uno de los dos, y recién al abrir el sobre. -->
+<audio id="cancion" loop preload="none">
+    <source src="audio/cancion.m4a" type="audio/mp4">
+    <source src="audio/cancion.mp3" type="audio/mpeg">
+</audio>
+
+
+</body>
+
+</html>
