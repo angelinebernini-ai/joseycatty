@@ -669,6 +669,10 @@ a{
     display:block;
     height:auto;
     margin:0 auto calc(var(--step) * .9);
+    /* Sin opacity a nivel de elemento: bajarla desteñía también el
+       relleno blanco de las prendas contra el papel crema, y ese
+       blanco tiene que leerse como el del swatch "Blanco". El trazo
+       se suaviza desde el filtro de cada una. */
 }
 
 /* Anchos calculados sobre el PNG ya recortado. Al quitarle el margen
@@ -676,7 +680,7 @@ a{
    65%, así que el mismo valor de antes lo agrandaba ~1.5x. */
 .ilustracion--dress{
     width:min(48%, 11rem);
-    filter:brightness(1.5) contrast(1.2) hue-rotate(177deg) saturate(.32);
+    filter:brightness(1.62) contrast(1.1) hue-rotate(177deg) saturate(.26);
 }
 
 /* Más ancha que la de dress code porque el dibujo es apaisado: a
@@ -685,7 +689,7 @@ a{
    imposible igualar tamaños por ancho). */
 .ilustracion--regalo{
     width:min(50%, 11.25rem);
-    filter:brightness(.92) contrast(2.3) hue-rotate(150deg) saturate(.4);
+    filter:brightness(1.05) contrast(1.95) hue-rotate(150deg) saturate(.3);
 }
 
 .colores{
